@@ -39,7 +39,7 @@ To get started, you need to:
 Inside mcp_client.py try (1) local mcp server and then also try connecting to github mcp server.
 
 For example, you can ask local mcp server:
-"who are all available users and what are their id_names?"
+"who are all available users and what are their id_num?"
 
 For example, you can ask github mcp server:
 "What is my github username?"

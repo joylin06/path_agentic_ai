@@ -22,7 +22,3 @@ Tools are defined inside the tools folder to make it easier to read.
 Like recitation, make sure to create a `.env` file and add your OpenAI API Key
 
 `OPENAI_API_KEY="sk..."`
-
-
-
-
