@@ -10,7 +10,7 @@ After completing this assignment, students will be able to:
 
 # Getting Started
 * Copy over your .env from recitation
-* fill out TODOs in `choose-your-own-rag.ipynb`, referencing recitation `financial_report.ipynb`is useful
+* fill out TODOs in `finance_terms.ipynb`, referencing recitation `financial_report.ipynb`is useful
 
 
 
