@@ -49,7 +49,7 @@ To get started, you need to:
 * to run: `uv run mcp_client.py`
 * to exit chat: `q` or `quit` or `exit`
 
-Inside mcp_client.py try (1) local mcp server and then also try connecting to github mcp server.
+Inside mcp_client.py try (1) local mcp server and then also try (2) connecting to github mcp server.
 
 For example, you can ask local mcp server:
 "who are all available users and what are their id_num?"
