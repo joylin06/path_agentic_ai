@@ -1,9 +1,12 @@
 # Recitation: Healthcare claims agent
 
-This recitation walks through building a healtcare claims processing workflow agent using LlamaIndex with tools 
-for eligiblity check, code validation, claim histry, and final claim decisions. 
+This assignment walks through building a healthcare claims processing workflow agent using LlamaIndex with tools 
+for eligiblity check, code validation, claim histry, and final claim decisions. This assignment introduced you to agentic AI patterns.
 
-Learning Objective:
+## Why Tool Calling Matters Here
+LLMs may hallucinate and cannot execute business logic. As a result, we want to use tool calling to allow the LLMs to make more grounded decisions when determining if a patient's health insurance claim should be approved / denied. 
+
+## Learning Objective:
 By the end of recitation, you will be able to:
 * create a mock member database and claim history for an insurance senario
 * create a work flow that takes in requests and approves / denies with basic fraud check
@@ -15,6 +18,8 @@ The healthcare claims agent notebook is organized into the following parts:
 2. Defining Tools
 3. LlamaIndex Agent Implementatin
 4. Processing Claims
+
+5. You will build a procesing agent that automatically verfied patient eligiblity, validates media codes, queries claim history, makes approval decisions and sends notifications to patients. 
 
 Tools are defined inside the tools folder to make it easier to read.
 
