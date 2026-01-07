@@ -1,5 +1,8 @@
 # Recitation: Hands on MCP Server Setup
 
+Welcome to the MCP recitation! This is a practical introduction to the Model COntext Protocol - a standard that lets LLM agents safely and reliably call tools in a structued way. 
+
+
 # Learning Objectives:
 After completing this recitation, students should be able to:
 * set up simple MCP server and client
@@ -9,7 +12,8 @@ After completing this recitation, students should be able to:
 
 # Overview:
 This recitation will walk through how to set up a simple MCP server and client. 
-In lecture, we learned that MCP is a standard that lets tools be called by LLMs in a structured way. The MCP server (mcp_server.py) is a simple backend service that exposes user-related actions as tools that an LLM can cafety call.
+`mcp_server.py` is a backend service that exposes user management tools (get profile, list all users)
+`mcp_client.py` is an interactive chat interface where you talk to an LLM Agent that can call those tools
 
 The MCP client (mcp_client.py) starts a workflow that repeatedly:
 * prompts the human for input
@@ -18,7 +22,16 @@ The MCP client (mcp_client.py) starts a workflow that repeatedly:
 * let's the agent call MCP tools 
 * terminates when user types ("exit", "quit", "q")
 
-run: `uv run mcp_client.py`
+# Getting Started
+run: in terminal `uv run mcp_client.py`
+
+The mcp client ruins a look that:
+* Asks you for a prompt ("Who is Alice?")
+* Sends your prompt to an LLM Agent
+* Agent reads available tools and decides if it needs them
+* Agent calls tools
+* Repsonse is streanmed back to you
+* Loop repeats until you quit chat interface
 
 
 Reference Links
